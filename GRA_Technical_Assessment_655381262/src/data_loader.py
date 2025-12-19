@@ -2,9 +2,9 @@ import pandas as pd
 
 
 def load_admissions(admissions_path: str) -> pd.DataFrame:
-    """
-    Load admissions.csv and safely parse dates.
-    """
+   
+    #Load admissions.csv and safely parse dates.
+    
     df = pd.read_csv(admissions_path)
 
     # Handle multiple date formats safely
@@ -15,9 +15,9 @@ def load_admissions(admissions_path: str) -> pd.DataFrame:
 
 
 def load_vitals(vitals_path: str) -> pd.DataFrame:
-    """
-    Load vitals.csv and safely parse MeasurementDate.
-    """
+    
+    #Load vitals.csv and safely parse MeasurementDate.
+    
     df = pd.read_csv(vitals_path)
 
     df["MeasurementDate"] = pd.to_datetime(
